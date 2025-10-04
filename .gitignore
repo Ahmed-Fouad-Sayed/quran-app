@@ -1,0 +1,52 @@
+# Build and environment-specific files
+*.apk
+*.ap_
+*.dex
+*.class
+build/
+.gradle/
+.idea/
+local.properties
+*.log
+*.DS_Store
+
+# Large database files (too big for GitHub)
+*.db
+*.jar
+
+# Android specific
+bin/
+gen/
+out/
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Release files
+app/release/
+app/build/
+*/build/
+
+# Proguard
+proguard/
+
+# Lint
+lint-results*.html
+lint-results*.xml
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

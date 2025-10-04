@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Theme for API 27+ with light navigation bar -->
+    <style name="Base.Theme.MyQuranApp" parent="android:Theme.Material.Light">
+        <!-- Spiritual Islamic color scheme -->
+        <item name="android:colorPrimary">@color/warm_sand</item>
+        <item name="android:colorAccent">@color/turquoise_green</item>
+        <item name="android:colorBackground">@color/primary_background</item>
+        
+        <!-- Status bar - Warm sand for spiritual feel -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/warm_sand</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        
+        <!-- Navigation bar - Soft off-white background with light navigation bar -->
+        <item name="android:navigationBarColor">@color/primary_background</item>
+        <!-- Light navigation bar for API 27+ -->
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

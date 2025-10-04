@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    
+    <style name="Base.Theme.MyQuranApp" parent="android:Theme.Material.Light">
+        <!-- Spiritual Islamic color scheme -->
+        <item name="android:colorPrimary">@color/warm_sand</item>
+        <item name="android:colorAccent">@color/turquoise_green</item>
+        <item name="android:colorBackground">@color/primary_background</item>
+        
+        <!-- Status bar - Warm sand for spiritual feel -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/warm_sand</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+        
+        <!-- Navigation bar - Soft off-white background -->
+        <item name="android:navigationBarColor">@color/primary_background</item>
+        <!-- Light navigation bar removed - handled in values-v27/themes.xml for API 27+ -->
+    </style>
+
+    <style name="Theme.MyQuranApp" parent="Base.Theme.MyQuranApp" />
+    
+    <!-- Arabic text style - Enhanced for spiritual reading -->
+    <style name="ArabicTextStyle">
+        <item name="android:textSize">20sp</item>
+        <item name="android:lineSpacingExtra">8dp</item>
+        <item name="android:textDirection">rtl</item>
+        <item name="android:textAlignment">viewEnd</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/almost_black</item>
+    </style>
+    
+    <!-- Secondary text style for translations and tafsir -->
+    <style name="SecondaryTextStyle">
+        <item name="android:textColor">@color/dark_gray</item>
+        <item name="android:lineSpacingExtra">4dp</item>
+    </style>
+    
+    <!-- Header text style for section titles -->
+    <style name="HeaderTextStyle">
+        <item name="android:textColor">@color/deep_teal_green</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    
+</resources>

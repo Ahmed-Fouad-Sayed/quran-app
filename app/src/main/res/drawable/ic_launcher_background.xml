@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:fillColor="@color/deep_teal_green"
+          android:pathData="M0,0h108v108h-108z"/>
+    <!-- Islamic geometric pattern -->
+    <path android:fillColor="#33FFFFFF"
+          android:fillAlpha="0.1"
+          android:pathData="M54,10L64,30L54,50L44,30L54,10Z"/>
+    <path android:fillColor="#33FFFFFF"
+          android:fillAlpha="0.1"
+          android:pathData="M54,58L64,78L54,98L44,78L54,58Z"/>
+    <path android:fillColor="#33FFFFFF"
+          android:fillAlpha="0.1"
+          android:pathData="M30,34L40,54L30,74L20,54L30,34Z"/>
+    <path android:fillColor="#33FFFFFF"
+          android:fillAlpha="0.1"
+          android:pathData="M78,34L88,54L78,74L68,54L78,34Z"/>
+</vector>

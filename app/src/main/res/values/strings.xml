@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Quran App</string>
+    
+    <!-- Main Screen -->
+    <string name="today_reading">Today\'s Reading</string>
+    <string name="loading_reading">Loading today\'s reading...</string>
+    <string name="error_loading">Something went wrong</string>
+    <string name="retry">Retry</string>
+    
+    <!-- Navigation -->
+    <string name="previous_day">Previous Day</string>
+    <string name="next_day">Next Day</string>
+    <string name="filter_tafsirs">Filter Tafsirs</string>
+    
+    <!-- Verse Card -->
+    <string name="surah_verse_format">Surah %1$d, Verse %2$d</string>
+    <string name="bookmark_verse">Bookmark Verse</string>
+    <string name="bookmark_tafsir">Bookmark Tafsir</string>
+    
+    <!-- Tafsir Card -->
+    <string name="tafsir_by_author">by %1$s</string>
+    <string name="show_more">Show More</string>
+    <string name="show_less">Show Less</string>
+    
+    <!-- Bookmarks -->
+    <string name="verse_bookmarked">Verse bookmarked successfully</string>
+    <string name="tafsir_bookmarked">Tafsir bookmarked successfully</string>
+    <string name="bookmark_error">Failed to bookmark</string>
+    
+    <!-- General -->
+    <string name="verses_range">Verses %1$s</string>
+    <string name="content_description_islamic_pattern">Islamic geometric pattern</string>
+</resources>

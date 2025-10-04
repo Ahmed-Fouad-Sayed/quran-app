@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spiritual Islamic color palette - Minimalist & Peaceful -->
+    <color name="warm_sand">#A67B5B</color>
+    <color name="islamic_gold">#A67B5B</color>
+    <color name="light_gold">#BFA08A</color>
+    <color name="deep_teal_green">#00695C</color>
+    <color name="turquoise_green">#00897B</color>
+    <color name="soft_off_white">#FDFDF9</color>
+    <color name="warm_white">#FDFDF9</color>
+    
+    <!-- Additional spiritual colors -->
+    <color name="islamic_teal">#00897B</color>
+    <color name="light_teal">#E0F2F1</color>
+    <color name="dark_green">#004D40</color>
+    <color name="light_green">#E0F2F1</color>
+    
+    <!-- Text colors - High contrast without harshness -->
+    <color name="almost_black">#1A1A1A</color>
+    <color name="dark_gray">#444444</color>
+    <color name="dark_text">#1A1A1A</color>
+    <color name="medium_text">#444444</color>
+    <color name="light_text">#666666</color>
+    <color name="on_dark_text">#FDFDF9</color>
+    
+    <!-- Background colors - All based on soft off-white -->
+    <color name="primary_background">#FDFDF9</color>
+    <color name="secondary_background">#FCFCF8</color>
+    <color name="card_background">#FDFDF9</color>
+    
+    <!-- Accent colors for highlights - Spiritual and subtle -->
+    <color name="highlight_sand">#33A67B5B</color>
+    <color name="highlight_teal">#3300695C</color>
+    <color name="highlight_turquoise">#3300897B</color>
+    <color name="highlight_gold">#33A67B5B</color>
+    <!-- Interactive element colors -->
+    <color name="active_interactive">#00897B</color>
+    <color name="disabled_interactive">#BDBDBD</color>
+    
+    <!-- Material Design System Colors (as fallback) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
