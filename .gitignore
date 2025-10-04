@@ -11,7 +11,6 @@ local.properties
 *.DS_Store
 
 # Large database files (too big for GitHub)
-*.db
 *.jar
 
 # Android specific
@@ -50,3 +49,4 @@ local.properties
 .Trashes
 ehthumbs.db
 Thumbs.db
+# Large database files are handled by Git LFS
